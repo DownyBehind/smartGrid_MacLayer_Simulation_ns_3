@@ -1,0 +1,115 @@
+```gitignore
+# ==========================
+# ns-3 / PLC / Docker project
+# .gitignore template
+# ==========================
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+*~
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# --- IDE / workspace ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- Python (helper scripts, tooling) ---
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# --- C/C++ build artifacts ---
+# (ns-3 uses waf; main outputs live under build/)
+build/
+*/build/
+build-*/
+
+# object/libs
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.d
+
+# coverage (if enabled)
+*.gcno
+*.gcda
+*.gcov
+
+# --- waf / ns-3 specifics ---
+.lock-waf*
+.waf-*/
+c4che/
+config.log
+config.py
+config.h
+compile_commands.json
+
+# ns-3 docs (generated)
+doc/html/
+doc/latex/
+doc/build/
+
+# --- Traces / logs / outputs (adjust to your workflow) ---
+# Keep CSV by default (often used as results) — do NOT ignore *.csv here.
+*.pcap
+*.pcapng
+*.pcap.gz
+*.trace
+*.tr
+*.log
+logs/
+trace/
+traces/
+out/
+output/
+results/tmp/
+/tmp/
+/tmp/**
+
+# FlowMonitor outputs (if exported)
+flowmon.xml
+flowmon-*.xml
+
+# SQLite result stores
+*.sqlite
+*.db
+
+# --- Archives / large downloads ---
+*.tar
+*.tar.gz
+*.tar.bz2
+*.zip
+
+# --- Docker (keep Dockerfile checked in) ---
+.env
+.env.*
+docker-compose.override.yml
+
+# --- Tags / cscope ---
+TAGS
+tags
+cscope.*
+
+# --- Optional: OMNeT++ artifacts (uncomment if repo also tracks OMNeT++) ---
+# *.vec
+# *.sca
+# results/*
+# out/*
+
+# --- Keep placeholder files ---
+!.gitkeep
+```
